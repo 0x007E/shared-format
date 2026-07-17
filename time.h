@@ -15,7 +15,7 @@
  *
  * @note This file is part of a larger project and subject to the license specified in the repository. For updates and the complete revision history, see the GitHub repository.
  *
- * @see https://github.com/0x007e/shared-format "Shared Format Data Types GitHub Repository"
+ * @see https://github.com/0x007e/core_types-format "Shared Format Data Types GitHub Repository"
  */
 
 #ifndef FORMAT_TIME_H_

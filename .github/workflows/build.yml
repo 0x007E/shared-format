@@ -22,7 +22,6 @@ jobs:
         run: |
           mkdir -p ./${{ env.OUTPUT_FOLDER }}/core_types/format
           cp -r ./time.h ./${{ env.OUTPUT_FOLDER }}/core_types/format/
-          cp -r ./LICENSE  ./${{ env.OUTPUT_FOLDER }}/LICENSE
           
       - name: Pack files for upload
         run: |
